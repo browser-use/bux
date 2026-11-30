@@ -274,7 +274,7 @@ sudo -u bux /opt/bux/venv/bin/pip install --quiet websockets httpx
 # --- browser-harness-js skill ---------------------------------------------
 if [ ! -d /home/bux/.claude/skills/cdp ]; then
 	say 'installing browser-harness-js skill'
-	sudo -u bux git clone --depth=1 \
+	sudo -u bux git -C /home/bux clone --depth=1 \
 		https://github.com/browser-use/browser-harness-js \
 		/home/bux/.claude/skills/cdp
 fi
