@@ -5,11 +5,14 @@ on:
     branches: [main]
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   lint:
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: shellcheck install.sh
         run: |
           sudo apt-get update -qq
@@ -30,7 +33,7 @@ jobs:
     # drops systemd units, writes /etc/bux/env, prints the success banner.
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - name: run install.sh
         run: |
           sudo BROWSER_USE_API_KEY=bu_ci_placeholder bash install.sh
