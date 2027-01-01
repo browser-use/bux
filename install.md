@@ -68,6 +68,8 @@ The script:
 
 Takes ~2-3 minutes on a fresh box. Idempotent — safe to rerun after edits.
 
+On a newly created VPS, wait until you can log in over SSH before timing the installer. In these [cloud deployment measurements](https://nocthost.com/deploy-time), the median time from the create request to an accepting login port was about 35 seconds on Hetzner and about 70 seconds on DigitalOcean.
+
 ### 4. First run
 
 ```bash
